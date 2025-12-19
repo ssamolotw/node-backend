@@ -1,4 +1,9 @@
 
 export function getMovies(req, res) {
-    res.status(200).json({ok: "Lista filmów"});
+    const movies = [
+    { title: "inception", year: 2010},
+    { title: "inception2", year: 2012},
+    { title: "inception3", year: 2014}
+]
+    res.status(200).json(movies);
 }
